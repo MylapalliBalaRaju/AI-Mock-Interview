@@ -1,0 +1,8 @@
+{
+  "name": "AI Mock Interview",
+  "description": "An advanced AI-powered mock interview platform that adapts to your performance, analyzes your resume against job descriptions, and provides actionable feedback with detailed readiness scoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
